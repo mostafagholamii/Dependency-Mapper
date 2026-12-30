@@ -1,0 +1,113 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: #0b1016;
+    color: #e6edf5;
+  }
+
+  body {
+    margin: 0;
+    background-color: #0b1016;
+    color: #e6edf5;
+    overflow-x: hidden;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom dark scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f151d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #273445;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #35465c;
+}
+
+/* React Flow dark infrastructure theme overrides */
+.react-flow {
+  background-color: #0b1016;
+}
+
+.react-flow__controls {
+  background: #141c26;
+  border: 1px solid #222e3d;
+  border-radius: 8px;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  background: #141c26;
+  border-bottom: 1px solid #222e3d;
+  color: #96a7ba;
+  fill: #96a7ba;
+  width: 30px;
+  height: 30px;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.react-flow__controls-button:last-child {
+  border-bottom: none;
+}
+
+.react-flow__controls-button:hover {
+  background: #1d2836;
+  color: #e6edf5;
+  fill: #e6edf5;
+}
+
+.react-flow__minimap {
+  background: #0f151d;
+  border: 1px solid #222e3d;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.react-flow__edge-textbg {
+  fill: #0b1016;
+}
+
+.react-flow__attribution {
+  background: transparent;
+  color: #536375;
+  font-size: 10px;
+}
+
+.react-flow__attribution a {
+  color: #6e8197;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

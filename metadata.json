@@ -1,0 +1,6 @@
+{
+  "name": "Dependency Mapper",
+  "description": "A read-only Linux service and dependency discovery platform that maps processes, systemd units, listening ports, network interfaces, and local socket connections into an evidence-based interactive topology graph.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
